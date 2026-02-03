@@ -6,8 +6,8 @@ pipeline {
     }
 
     environment {
-        GITHUB_REPO_URL = 'https://github.com/GnanendharReddy8/FinanceTracker.git'
-        DOCKERHUB_USER = 'gnanendhar8'
+        GITHUB_REPO_URL = 'https://github.com/url'
+        DOCKERHUB_USER = ''
     }
 
     stages {
